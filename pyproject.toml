@@ -1,0 +1,45 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-tv-provider-dk-regions"
+version = "0.1.0a1"
+description = "Danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland. Off until you have read the terms."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "television", "danish", "regional", "emkay"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "ovos-skill-tv>=0.1.0a13",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-tv-provider-dk-regions"
+Issues = "https://github.com/emkay-voice/ovos-tv-provider-dk-regions/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png"
+
+[project.entry-points."ovos.tv.provider"]
+dk-regions = "ovos_tv_provider_dk_regions:RegionsProvider"
+
+[tool.setuptools]
+packages = ["ovos_tv_provider_dk_regions"]
+
+[tool.setuptools.package-dir]
+ovos_tv_provider_dk_regions = ""
+
+[tool.setuptools.package-data]
+ovos_tv_provider_dk_regions = ["*.json", "*.png", "*.svg"]
