@@ -20,7 +20,7 @@ classifiers = [
     "Topic :: Multimedia :: Video",
 ]
 dependencies = [
-    "ovos-skill-tv>=0.1.0a13",
+    "ovos-skill-tv>=0.1.0a11",
 ]
 
 [project.optional-dependencies]

@@ -8,7 +8,6 @@ This is an alpha. It is not made or approved by the stations.
 ## Examples
 
 - "Vis TV 2 Fyn", "skift til Kosmopol", "næste kanal"
-- "Hvad er der på TV Syd i aften?"
 
 ## You turn it on yourself
 
@@ -32,7 +31,8 @@ Read on 27 December 2026.
 | TV2 Nord, TV2 ØST, TV MIDTVEST | Private users may embed their videos, but only in the station's own player, with its embed function. The live channel has none, and their pages may not be shown in others' frames |
 | Kanal Hovedstaden | its site is closed |
 
-What is on comes from the television's own guide. A station can change the address of its stream; then the channel is dark until it is changed here.
+**No programmes to ask for.** The TV guides have a "TV 2/Fyn" and so on, but that is TV 2 with the region's news in it, not the channel the
+station streams on its own site. A station can change the address of its stream; then the channel is dark until it is changed here.
 
 ## Languages
 

@@ -7,7 +7,7 @@ LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES",
 def test_the_channels_in_denmark_only():
     channels = RegionsProvider().channels("da-DK", "DK")
     assert [c.id for c in channels] == ["fyn", "bornholm", "kosmopol", "syd", "ostjylland"] and not any(fits(c) for c in channels)
-    assert all(c.url.endswith(".m3u8") and c.listing[0] == "DK" for c in channels)
+    assert all(c.url.endswith(".m3u8") and not c.listing for c in channels)
     names = [n for c in channels for n in c.says]
     assert len(names) == len(set(names)) and all(n == n.lower() for n in names)
     assert RegionsProvider().channels("da-DK", "SE") == [] == RegionsProvider().channels("en-US", "US")

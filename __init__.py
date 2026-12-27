@@ -24,17 +24,17 @@ from pathlib import Path
 from ovos_skill_tv.provider import STREAM, Channel, TVProvider
 
 JW = "https://cdn.jwplayer.com/live/broadcast/"
-#: (id, name, what else it may be called, the stream, the station's own page, its name in the Danish TV guide)
+#: (id, name, what else it may be called, the stream, the station's own page).
+#: No programmes: the TV guides' "Regional - TV 2/Fyn" is TV 2 with the region's news in it, not these channels
 CHANNELS = (
-    ("fyn", "TV 2 Fyn", ["tv 2 fyn", "tv2 fyn", "tv to fyn", "tv fyn"], JW + "igp9r9oc.m3u8", "https://www.tv2fyn.dk/live-tv", "Regional - TV 2/Fyn"),
+    ("fyn", "TV 2 Fyn", ["tv 2 fyn", "tv2 fyn", "tv to fyn", "tv fyn"], JW + "igp9r9oc.m3u8", "https://www.tv2fyn.dk/live-tv"),
     ("bornholm", "TV2 Bornholm", ["tv2 bornholm", "tv 2 bornholm", "tv to bornholm", "tv bornholm"], JW + "vvNWt4O9.m3u8",
-     "https://www.tv2bornholm.dk/live-tv", "Regional - TV 2/Bornholm"),
-    ("kosmopol", "TV 2 Kosmopol", ["tv 2 kosmopol", "tv2 kosmopol", "tv to kosmopol", "kosmopol", "tv 2 lorry"],
-     "https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8", "https://www.tv2kosmopol.dk/live", "TV 2 Kosmopol"),
-    ("syd", "tvSyd", ["tvsyd", "tv syd", "tv 2 syd"], JW + "bcZFHqNK.m3u8", "https://www.tvsyd.dk/live-tv", "Regional - TV Syd"),
+     "https://www.tv2bornholm.dk/live-tv"),
+    ("kosmopol", "Kosmopol", ["kosmopol", "tv 2 kosmopol", "tv2 kosmopol", "tv to kosmopol", "tv 2 lorry"],
+     "https://content.jwplatform.com/live/broadcast/P9pBJPnp.m3u8", "https://www.tv2kosmopol.dk/live"),
+    ("syd", "tvSyd", ["tvsyd", "tv syd", "tv 2 syd"], JW + "bcZFHqNK.m3u8", "https://www.tvsyd.dk/live-tv"),
     ("ostjylland", "TV2 Østjylland", ["tv2 østjylland", "tv 2 østjylland", "tv to østjylland", "tv østjylland"],
-     "https://livecdn.euw1-0005.jwplive.com/live/sites/nkFvCoRA/media/y6u3VSWN/live.isml/.m3u8", "https://www.tv2ostjylland.dk/live-tv",
-     "Regional - TV 2 / Østjylland"))
+     "https://livecdn.euw1-0005.jwplive.com/live/sites/nkFvCoRA/media/y6u3VSWN/live.isml/.m3u8", "https://www.tv2ostjylland.dk/live-tv"))
 
 
 class RegionsProvider(TVProvider):
@@ -44,6 +44,6 @@ class RegionsProvider(TVProvider):
     def channels(self, lang, country):
         if country != "DK":                      # what they may send elsewhere isn't said
             return []
-        return [Channel(id=id_, name=name, kind=STREAM, sender=name, says=says, url=url, site=page, any_language=False, listing=("DK", listed),
+        return [Channel(id=id_, name=name, kind=STREAM, sender=name, says=says, url=url, site=page, any_language=False,
                         why="The station's own live stream, open to anybody on its site; the user has read that it reserves its rights and judges it")
-                for id_, name, says, url, page, listed in CHANNELS]
+                for id_, name, says, url, page in CHANNELS]
