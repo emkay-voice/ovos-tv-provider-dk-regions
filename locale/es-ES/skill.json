@@ -1,0 +1,19 @@
+{
+ "skill_id": "ovos-tv-provider-dk-regions.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-tv-provider-dk-regions",
+ "package_name": "ovos-tv-provider-dk-regions",
+ "pip_spec": "ovos-tv-provider-dk-regions",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Televisiones regionales danesas",
+ "description": "TV 2 Fyn, TV2 Bornholm, Kosmopol, tvSyd y TV2 Østjylland, en directo. Solo en Dinamarca.",
+ "examples": [
+  "pon TV 2 Fyn"
+ ],
+ "tags": [
+  "emkay",
+  "television",
+  "tv guide"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png"
+}
