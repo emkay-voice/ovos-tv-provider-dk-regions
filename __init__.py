@@ -12,7 +12,7 @@
 # See the License for the specific language governing permissions and
 # limitations under the License.
 
-"""Danish regional television for ovos-skill-tv, live, for those in Denmark: the TV 2 regions that show their channel on their own
+"""Danish regional television for ovos-media-provider-tv, live, for those in Denmark: the TV 2 regions that show their channel on their own
 site and say nothing against its being shown elsewhere.
 
 The streams are the ones the stations' own pages play, open to anybody. The stations reserve their rights, so this provider is off
@@ -21,7 +21,7 @@ until the user has read that and turned it on (`terms`). TV2 Nord, TV2 ØST and 
 import json
 from pathlib import Path
 
-from ovos_skill_tv.provider import STREAM, Channel, TVProvider
+from ovos_media_provider_tv.provider import STREAM, Channel, TVProvider
 
 JW = "https://cdn.jwplayer.com/live/broadcast/"
 #: (id, name, what else it may be called, the stream, the station's own page).

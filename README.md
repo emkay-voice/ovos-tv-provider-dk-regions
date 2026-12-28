@@ -1,7 +1,9 @@
 # <img src='https://raw.githubusercontent.com/emkay-voice/ovos-tv-provider-dk-regions/main/icon.png' card_color='#827717' width='50' height='50' style='vertical-align:bottom'/> Danish regional television
 
-TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland, live, for [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv).
+TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland, live, for [ovos-media-provider-tv](https://github.com/emkay-voice/ovos-media-provider-tv).
 For those in Denmark. Made for [Emkay](https://emkay.ai), works on any OpenVoiceOS with a screen that shows web pages.
+
+"Play …" works with that alone. [ovos-skill-tv](https://github.com/emkay-voice/ovos-skill-tv) adds the rest of a television: "show …", "next channel", what is on, and other rooms.
 
 This is an alpha. It is not made or approved by the stations.
 
@@ -24,8 +26,8 @@ used like this, please open an issue.
 
 ## Without the control panel
 
-This provider is turned on in the television skill's settings,
-`~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`, by its name `dk-regions` in `accepted`. It has no other
+This provider is turned on in the television's settings,
+`~/.config/mycroft/media_providers/tv.json`, by its name `dk-regions` in `accepted`. It has no other
 settings.
 
 First read what the stations' terms keep, in [You turn it on yourself](#you-turn-it-on-yourself) above. Turning it on means you
@@ -37,7 +39,7 @@ have read and accept them:
 }
 ```
 
-OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep the rest. If there already is
+Make the file if it isn't there. If it is, add your line inside its `{ }` and keep the rest. If there already is
 an `accepted`, add the name to its list. Restart OpenVoiceOS afterwards. Take the name out of the list to turn it off again.
 
 ## Who isn't here, and why

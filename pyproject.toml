@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-tv-provider-dk-regions"
-version = "0.1.0a1"
-description = "Danish regional television, live, for ovos-skill-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland. Off until you have read the terms."
+version = "0.1.0a2"
+description = "Danish regional television, live, for ovos-media-provider-tv: TV 2 Fyn, TV2 Bornholm, TV 2 Kosmopol, tvSyd and TV2 Østjylland. Off until you have read the terms."
 readme = "README.md"
 license = {text = "Apache-2.0"}
 authors = [{name = "emkay-voice"}]
@@ -20,7 +20,7 @@ classifiers = [
     "Topic :: Multimedia :: Video",
 ]
 dependencies = [
-    "ovos-skill-tv>=0.1.0a11",
+    "ovos-media-provider-tv>=0.1.0a1",
 ]
 
 [project.optional-dependencies]

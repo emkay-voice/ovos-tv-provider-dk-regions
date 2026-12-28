@@ -1,4 +1,4 @@
-from ovos_skill_tv.provider import fits
+from ovos_media_provider_tv.provider import fits
 from ovos_tv_provider_dk_regions import RegionsProvider
 
 LANGS = ["ca-ES", "da-DK", "de-DE", "en-US", "es-ES", "eu-ES", "fr-FR", "gl-ES", "it-IT", "nb-NO", "nl-NL", "pt-BR", "pt-PT", "sv-SE"]
