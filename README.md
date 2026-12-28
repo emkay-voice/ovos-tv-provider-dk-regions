@@ -22,6 +22,24 @@ reserve all rights to what is on their sites, and say nothing about showing it e
 Whether that is all right for you is yours to judge. We are not lawyers, and this is not legal advice. If a station would rather not have it
 used like this, please open an issue.
 
+## Without the control panel
+
+This provider is turned on in the television skill's settings,
+`~/.config/mycroft/skills/ovos-skill-tv.emkay-voice/settings.json`, by its name `dk-regions` in `accepted`. It has no other
+settings.
+
+First read what the stations' terms keep, in [You turn it on yourself](#you-turn-it-on-yourself) above. Turning it on means you
+have read and accept them:
+
+```json
+{
+  "accepted": ["dk-regions"]
+}
+```
+
+OpenVoiceOS makes the file the first time the skill runs: add your line inside its `{ }` and keep the rest. If there already is
+an `accepted`, add the name to its list. Restart OpenVoiceOS afterwards. Take the name out of the list to turn it off again.
+
 ## Who isn't here, and why
 
 Read on 27 December 2026.
